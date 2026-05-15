@@ -1,0 +1,116 @@
+/* Базовые стили для всего документа */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+/* Контейнер для галереи - содержит изображения и кнопки навигации */
+.gallery-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    width: 100%;
+    overflow: hidden; /* Скрывает изображения, выходящие за пределы контейнера */
+}
+
+/* Стили для кнопок навигации по галерее */
+.nav-btn {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+/* Стили для отключенной кнопки (когда достигнут край галереи) */
+.nav-btn.disabled {
+    background-color: #ccc !important;
+    cursor: not-allowed !important;
+}
+
+/* Контейнер с изображениями - прокручивается по горизонтали */
+.gallery {
+    display: flex;
+    overflow-x: hidden;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+    width: calc(100% - 120px); /* Оставляем место под 2 кнопки навигации */
+    margin: 0 10px;
+}
+
+/* Стили для каждого изображения в галерее */
+.gallery img {
+    height: 100px;
+    object-fit: cover; /* Сохраняет пропорции изображения */
+    margin: 0 5px;
+    cursor: pointer;
+    transition: transform 0.2s; /* Плавный переход при наведении */
+}
+
+/* Эффект при наведении на изображение */
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Стили для оверлея (модального окна) при открытии изображения в полноэкранном режиме */
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8); /* Полупрозрачный черный фон */
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Активный класс для отображения оверлея */
+.lightbox.active {
+    display: flex;
+}
+
+/* Кнопка закрытия оверлея */
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+/* Стили для изображения в оверлее */
+.lightbox-img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain; /* Сохраняет пропорции изображения */
+}
+
+/* Стили для кнопок навигации внутри оверлея */
+.lightbox-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255,255,255,0.5);
+    border: none;
+    font-size: 30px;
+    padding: 10px;
+    cursor: pointer;
+    color: white;
+}
+
+/* Положение левой кнопки навигации */
+.lightbox-nav.prev-lightbox {
+    left: 20px;
+}
+
+/* Положение правой кнопки навигации */
+.lightbox-nav.next-lightbox {
+    right: 20px;
+}

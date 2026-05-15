@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Фотогалерея</title>
+    <!-- Подключаем библиотеку jQuery для удобной работы с DOM и событиями -->
+    <script src="lib/jquery-3.7.1.min.js"></script>
+    <!-- Подключаем внешние файлы стилей и скриптов -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <h1>Моя фотогалерея</h1>
+
+    <!-- Первая галерея - содержит изображения с номерами от 1 до 15 -->
+    <!-- Каждое изображение имеет путь к миниатюре и к полноразмерному изображению -->
+    <div class="gallery-container">
+        <button class="nav-btn prev-btn">←</button>
+        <div class="gallery">
+            <img src="thumbnails/thumb_1.jpg" data-large="fullsize/full_1.jpg" alt="Фото 1">
+            <img src="thumbnails/thumb_2.jpg" data-large="fullsize/full_2.jpg" alt="Фото 2">
+            <img src="thumbnails/thumb_3.jpg" data-large="fullsize/full_3.jpg" alt="Фото 3">
+            <img src="thumbnails/thumb_4.jpg" data-large="fullsize/full_4.jpg" alt="Фото 4">
+            <img src="thumbnails/thumb_5.jpg" data-large="fullsize/full_5.jpg" alt="Фото 5">
+            <img src="thumbnails/thumb_6.jpg" data-large="fullsize/full_6.jpg" alt="Фото 6"> 
+            <img src="thumbnails/thumb_7.jpg" data-large="fullsize/full_7.jpg" alt="Фото 7">
+            <img src="thumbnails/thumb_8.jpg" data-large="fullsize/full_8.jpg" alt="Фото 8">
+            <img src="thumbnails/thumb_9.jpg" data-large="fullsize/full_9.jpg" alt="Фото 9"> 
+            <img src="thumbnails/thumb_10.jpg" data-large="fullsize/full_10.jpg" alt="Фото 10">
+            <img src="thumbnails/thumb_11.jpg" data-large="fullsize/full_11.jpg" alt="Фото 11">
+            <img src="thumbnails/thumb_12.jpg" data-large="fullsize/full_12.jpg" alt="Фото 12"> 
+            <img src="thumbnails/thumb_13.jpg" data-large="fullsize/full_13.jpg" alt="Фото 13">
+            <img src="thumbnails/thumb_14.jpg" data-large="fullsize/full_14.jpg" alt="Фото 14">
+            <img src="thumbnails/thumb_15.jpg" data-large="fullsize/full_15.jpg" alt="Фото 15"> 
+        </div>
+        <button class="nav-btn next-btn">→</button>
+    </div>
+
+    <!-- Вторая галерея - содержит изображения с буквами от A до O -->
+    <div class="gallery-container">
+        <button class="nav-btn prev-btn">←</button>
+        <div class="gallery">
+            <img src="thumbnails/thumb_A.jpg" data-large="fullsize/full_A.jpg" alt="Фото A">
+            <img src="thumbnails/thumb_B.jpg" data-large="fullsize/full_B.jpg" alt="Фото B">
+            <img src="thumbnails/thumb_C.jpg" data-large="fullsize/full_C.jpg" alt="Фото C">
+            <img src="thumbnails/thumb_D.jpg" data-large="fullsize/full_D.jpg" alt="Фото D">
+            <img src="thumbnails/thumb_E.jpg" data-large="fullsize/full_E.jpg" alt="Фото E">
+            <img src="thumbnails/thumb_F.jpg" data-large="fullsize/full_F.jpg" alt="Фото F">
+            <img src="thumbnails/thumb_G.jpg" data-large="fullsize/full_G.jpg" alt="Фото G">
+            <img src="thumbnails/thumb_H.jpg" data-large="fullsize/full_H.jpg" alt="Фото H">
+            <img src="thumbnails/thumb_I.jpg" data-large="fullsize/full_I.jpg" alt="Фото I">
+            <img src="thumbnails/thumb_J.jpg" data-large="fullsize/full_J.jpg" alt="Фото J">
+            <img src="thumbnails/thumb_K.jpg" data-large="fullsize/full_K.jpg" alt="Фото K">
+            <img src="thumbnails/thumb_L.jpg" data-large="fullsize/full_L.jpg" alt="Фото L">
+            <img src="thumbnails/thumb_M.jpg" data-large="fullsize/full_M.jpg" alt="Фото M">
+            <img src="thumbnails/thumb_N.jpg" data-large="fullsize/full_N.jpg" alt="Фото N">
+            <img src="thumbnails/thumb_O.jpg" data-large="fullsize/full_O.jpg" alt="Фото O">
+        </div>
+        <button class="nav-btn next-btn">→</button>
+    </div>
+
+    <!-- Оверлей для отображения изображений в полноэкранном режиме -->
+    <!-- Скрывается/показывается с помощью JavaScript -->
+    <div class="lightbox">
+        <span class="close-btn">&times;</span>
+        <img class="lightbox-img">
+        <button class="lightbox-nav prev-lightbox">←</button>
+        <button class="lightbox-nav next-lightbox">→</button>
+    </div>
+
+</body>
+</html>
